@@ -62,6 +62,18 @@ jobs:
           path: dist/*.apk
           if-no-files-found: error
 
+      # A APK mais recente fica também no ramo "apk" (só a APK), para se poder descarregar com git.
+      - name: Guardar a APK no ramo apk
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          mkdir -p "$RUNNER_TEMP/apkbr" && cd "$RUNNER_TEMP/apkbr"
+          git init -q -b apk
+          cp "$GITHUB_WORKSPACE"/dist/*.apk ./OficinaDeAcordes.apk
+          printf 'APK compilada a partir de %s (compilação %s).\n' "$GITHUB_SHA" "$GITHUB_RUN_NUMBER" > LEIA-ME.txt
+          git add -A
+          git -c user.name="github-actions" -c user.email="github-actions@users.noreply.github.com" commit -q -m "APK 1.0.$GITHUB_RUN_NUMBER"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" apk
+
       - name: Publicar em Releases (quando há uma tag v…)
         if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2
