@@ -3713,6 +3713,60 @@ const TH = (() => {
     {g:'pt', t:'Indo eu, indo eu', a:'Tradicional (Beira Alta)', k:'G', bpm:104, m:'2/4', p:'D.DU', n:1, s:'[Moda]\n| G | G | C | G |\n| G | D7 | G | G | x2'},
     {g:'pt', t:'Milho Verde', a:'Tradicional (Minho)', k:'G', bpm:96, m:'2/4', p:'D.DU', n:1, s:'[Moda]\n| G | D7 | D7 | G |\n| G | D7 | D7 | G | x2'},
     {g:'pt', t:'Ó Rama, ó que linda rama', a:'Tradicional (Beira)', k:'C', bpm:96, m:'3/4', p:'D.DUDU', n:1, s:'[Moda]\n| C | C | F | C |\n| C | G7 | G7 | C | x2'},
+    {g:'pt', t:"Ao passar a ribeirinha", a:"Tradicional (Açores)", k:"A", bpm:100, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes comparados com cifras publicadas; a divisão em compassos é proposta pela app. Confirma a cantar.", s:"[Moda]\n| A | E7 | E7 | A |\n| A | E7 | E7 | A |"},
+    {g:'pt', t:"Ó Rosa, arredonda a saia", a:"Tradicional", k:"D", bpm:100, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes comparados com cifras publicadas; a divisão em compassos é proposta pela app. Confirma a cantar.", s:"[Refrão]\n| D | A7 | A7 | D |\n| D | A7 | A7 | D |\n[Quadra]\n| D | A7 | A7 | D |\n| D | A7 | A7 | D |"},
+    {g:'pt', t:"Oliveira da serra", a:"Tradicional (Alentejo)", k:"C", bpm:96, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes comparados com cifras publicadas; a divisão em compassos é proposta pela app. Confirma a cantar.", s:"[Quadra]\n| C | G7 | G7 | C |\n[Refrão]\n| C | G7 | G7 | C | x2"},
+    {g:'pt', t:"Tia Anica de Loulé", a:"Tradicional (Algarve)", k:"A", bpm:104, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes comparados com cifras publicadas; a divisão em compassos é proposta pela app. Confirma a cantar.", s:"[Quadra]\n| A | A | E7 | E7 |\n| E7 | E7 | A | A |\n[Refrão]\n| A | A | A | E7 |\n| E7 | E7 | E7 | A |"},
+    {g:'pt', t:"Laurindinha", a:"Tradicional", k:"G", bpm:120, m:"3/4", p:"D.DUDU", n:1, f:"Melodia tradicional. Acordes comparados com cifras publicadas; a divisão em compassos é proposta pela app. Confirma a cantar.", s:"[Quadra]\n| D7 | D7 | G | G | x2\n| C | C | G | G |\n| D7 | D7 | G | G |"},
+    {g:'pt', t:"As pombinhas da Catrina", a:"Tradicional", k:"D", bpm:96, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes propostos pela app, sem fonte encontrada. Confirma a cantar e muda o que não soar bem.", s:"[Quadra]\n| D | A7 | A7 | D | x2"},
+    {g:'pt', t:"Alecrim", a:"Tradicional", k:"C", bpm:110, m:"3/4", p:"D.DUDU", n:1, f:"Melodia tradicional. Acordes propostos pela app, sem fonte encontrada. Confirma a cantar e muda o que não soar bem.", s:"[Quadra]\n| C | C | C | G7 |\n| G7 | G7 | G7 | C |\n[Refrão]\n| C | C | C | G7 |\n| G7 | G7 | G7 | C |"},
+    {g:'pt', t:"Atirei o pau ao gato", a:"Tradicional", k:"C", bpm:96, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes propostos pela app, sem fonte encontrada. Confirma a cantar e muda o que não soar bem.", s:"[Roda]\n| C | C | G7 | C |\n| F | C | G7 | G7 |\n| C | C |"},
+    {g:'pt', t:"Bailinho da Madeira", a:"Tradicional (Madeira)", k:"A", bpm:120, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Sequência lida numa só coletânea de cifras, de extração difícil; compasso e divisão em compassos por confirmar.", s:"[Quadra]\n| A | E7 | A | A |\n| E7 | A | E7 | A |"},
+    {g:'pt', t:"San Macaio", a:"Tradicional (Açores)", k:"G", bpm:104, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Sequência lida numa só coletânea de cifras, de extração difícil; compasso e divisão em compassos por confirmar.", s:"[Quadra]\n| G | G | D7 | G | x2"},
+    {g:'pt', t:"Pézinho do Pico", a:"Tradicional (Açores)", k:"A", bpm:104, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Sequência lida numa só coletânea de cifras, de extração difícil; compasso e divisão em compassos por confirmar.", s:"[Quadra]\n| A | E | A | A |\n| E | E | A | A |"},
+    {g:'pt', t:"Olhos pretos", a:"Tradicional (Açores)", k:"C", bpm:96, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Sequência lida numa só coletânea de cifras, de extração difícil; compasso e divisão em compassos por confirmar.", s:"[Quadra]\n| C | C | G7 | C |\n| F | C | G7 | C |"},
+    {g:'pt', t:"Charamba", a:"Tradicional (Açores)", k:"Am", bpm:100, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Sequência lida numa só coletânea de cifras, de extração difícil; compasso e divisão em compassos por confirmar.", s:"[Quadra]\n| Am G7 | C | F | E | x2"},
+    {g:'pt', t:"O ladrão", a:"Tradicional (Açores)", k:"Bm", bpm:96, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Sequência lida numa só coletânea de cifras, de extração difícil; compasso e divisão em compassos por confirmar.", s:"[Quadra]\n| Bm F#7 | Bm | F#7 | Bm |\n| F#7 | Bm | F#7 | Bm |"},
+    {g:'pt', t:"Menina estás à janela", a:"Tradicional (Alentejo)", k:"C", bpm:90, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Sequência lida numa só coletânea de cifras, de extração difícil; compasso e divisão em compassos por confirmar.", s:"[Quadra]\n| C | F | G | C |\n| Am | F | G | C |"},
+    {g:'pt', t:"O mar enrola na areia", a:"Tradicional", k:"G", bpm:60, m:"6/8", p:"D..DU.", n:1, f:"Melodia tradicional. Acordes tirados da melodia escrita em pauta ou em ABC. Confirma a cantar.", s:"[Refrão]\n| G | D7 | D7 | G |\n| G | D7 | D7 | G |\n[Quadra]\n| G | D7 | D7 | D7 |\n| D7 | D7 | D7 | G |"},
+    {g:'pt', t:"A minha saia velhinha", a:"Tradicional (Minho)", k:"C", bpm:60, m:"6/8", p:"D..DU.", n:1, f:"Melodia tradicional. Acordes tirados da melodia escrita em pauta ou em ABC. Confirma a cantar.", s:"[Quadra]\n| C | C | G7 | C | x2"},
+    {g:'pt', t:"Lá vai o comboio", a:"Tradicional", k:"C", bpm:100, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes tirados da melodia escrita em pauta ou em ABC. Confirma a cantar.", s:"[Roda]\n| C | G7 | G7 | C |\n| C | G7 | C G7 | C |"},
+    {g:'pt', t:"No alto da montanha", a:"Tradicional", k:"C", bpm:100, m:"3/4", p:"D.DUDU", n:1, f:"Melodia tradicional. Acordes tirados da melodia escrita em pauta ou em ABC. Confirma a cantar.", s:"[Quadra]\n| C | G7 | G7 | C | x2\n[Segunda parte]\n| C | C | G7 | C |\n| F | G7 | G7 | C |"},
+    {g:'pt', t:"Uma sardinha", a:"Tradicional", k:"C", bpm:120, m:"4/4", p:"D.DU.UDU", n:1, f:"Melodia tradicional. Acordes tirados da melodia escrita em pauta ou em ABC. Confirma a cantar.", s:"[Roda]\n| C | G7 C | C | G7 C |\n| C | C G7 | C | G7 C |"},
+    {g:'pt', t:"Este linho é mourisco", a:"Tradicional (Minho)", k:"Dm", bpm:90, m:"3/4", p:"D.DUDU", n:1, f:"Melodia tradicional. Acordes tirados da melodia escrita em pauta ou em ABC. Confirma a cantar.", s:"[Quadra]\n| Gm | Dm | A7 | Dm |\n[Refrão]\n| Gm | Dm | F / C | Dm | x2"},
+    {g:'pt', t:"O Menino está dormindo", a:"Tradicional", k:"C", bpm:80, m:"4/4", p:"D.D.D.D.", n:1, f:"Melodia tradicional. Acordes tirados da melodia escrita em pauta ou em ABC. Confirma a cantar.", s:"[Quadra]\n| C | G7 | F | C | x2\n[Refrão]\n| C | Am | G7 | C | x2"},
+    {g:'pt', t:"Cantar dos Reis (Donões, Montalegre)", a:"Tradicional (Trás-os-Montes)", k:"F", bpm:60, m:"3/4", p:"D.DUDU", n:1, f:"Melodia tradicional. Acordes tirados da melodia escrita em pauta ou em ABC. Confirma a cantar.", s:"[Canto]\n| F | F / C7 | F | Bb |\n| C7 | C7 | C7 | F |\n| F | F | Bb | Gm |\n| C7 | C7 | F |"},
+    {g:'pt', t:"Oh meu S. Bentinho", a:"Tradicional (Minho)", k:"C", bpm:60, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes tirados da melodia escrita em pauta ou em ABC. Confirma a cantar.", s:"[Quadra]\n| C | F | G7 | C | x2\n[Refrão]\n| F | G7 | G7 | C | x2"},
+    {g:'pt', t:"Verde-gaio", a:"Tradicional", k:"C", bpm:80, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes tirados da melodia escrita em pauta ou em ABC. Confirma a cantar.", s:"[Moda]\n| F | C | F | C |\n| F | C | G7 | C | x2"},
+    {g:'pt', t:"Canário", a:"Tradicional (Trás-os-Montes)", k:"Dm", bpm:90, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes tirados da melodia escrita em pauta ou em ABC. Confirma a cantar.", s:"[Canto]\n| Dm | A7 | Dm | Gm |\n| Gm | A7 | Dm | Dm |\n| Dm | A7 | Gm | A7 |\n| Dm A7 | Dm |"},
+    {g:'pt', t:"A barata diz que tem", a:"Tradicional", k:"G", bpm:104, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes tirados da melodia escrita em pauta ou em ABC. Confirma a cantar.", s:"[Quadra]\n| G | G | D7 | G |\n| C | C | C | G |\n| G | D7 | D7 | G |"},
+    {g:'pt', t:"A moda da Rita", a:"Tradicional", k:"C", bpm:92, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes tirados da melodia escrita em pauta ou em ABC. Confirma a cantar.", s:"[Primeira parte]\n| C | C | F | G | x2\n[Segunda parte]\n| F | Dm | G7 | C | x2"},
+    {g:'pt', t:"A moleirinha", a:"Tradicional", k:"Dm", bpm:66, m:"6/8", p:"D..DU.", n:1, f:"Melodia tradicional. Acordes tirados da melodia escrita em pauta ou em ABC. Confirma a cantar.", s:"[Primeira parte]\n| Dm Gm | Dm | A7 | Dm | x2\n[Segunda parte]\n| A7 | Dm | A7 | Dm | x2"},
+    {g:'pt', t:"A pomba", a:"Tradicional", k:"Em", bpm:120, m:"4/4", p:"D.DU.UDU", n:1, f:"Melodia tradicional. Acordes tirados da melodia escrita em pauta ou em ABC. Confirma a cantar.", s:"[Primeira parte]\n| Em | Em | Am | B7 |\n[Segunda parte]\n| Am | Em | B7 | Em | x2"},
+    {g:'pt', t:"Pezinho da vila", a:"Tradicional (Açores)", k:"C", bpm:104, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes de uma cifra publicada; compasso e divisão em compassos propostos pela app.", s:"[Quadra]\n| C | G | C | C |\n| G | G | C | C |"},
+    {g:'pt', t:"Todos me querem", a:"Tradicional", k:"C", bpm:104, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes de uma cifra publicada; compasso e divisão em compassos propostos pela app.", s:"[Quadra]\n| C | C | G | G | x2\n| C | C |"},
+    {g:'pt', t:"Eu ouvi um passarinho", a:"Tradicional", k:"C", bpm:100, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes de uma cifra publicada; compasso e divisão em compassos propostos pela app.", s:"[Quadra]\n| C | G | C | C |\n| G | G | C | C |"},
+    {g:'pt', t:"Ó malhão, triste malhão", a:"Tradicional", k:"C", bpm:90, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes de uma cifra publicada; compasso e divisão em compassos propostos pela app.", s:"[Quadra]\n| C | C | C | C |\n| G | G | C | C |\n| C | G | C | C |"},
+    {g:'pt', t:"A praia", a:"Tradicional (Açores)", k:"A", bpm:96, m:"4/4", p:"D.DU.UDU", n:1, f:"Melodia tradicional. Acordes de uma cifra publicada; compasso e divisão em compassos propostos pela app.", s:"[Quadra]\n| A | F#m | D | E | x2"},
+    {g:'pt', t:"Bela aurora", a:"Tradicional (Açores)", k:"E", bpm:96, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes de uma cifra publicada; compasso e divisão em compassos propostos pela app.", s:"[Quadra]\n| A | E | B7 | E | x2"},
+    {g:'pt', t:"Chula", a:"Tradicional", k:"C", bpm:120, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes de uma cifra publicada; compasso e divisão em compassos propostos pela app.", s:"[Moda]\n| C G7 | C | G7 | C |\n| C | G7 | C G7 | C |"},
+    {g:'pt', t:"Entrudo", a:"Tradicional (Beira Baixa)", k:"F#m", bpm:100, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes de uma cifra publicada; compasso e divisão em compassos propostos pela app.", s:"[Quadra]\n| F#m | F#m | E | F#m |\n| E | E | F#m | F#m |"},
+    {g:'pt', t:"Lira", a:"Tradicional (Açores)", k:"A", bpm:90, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes de uma cifra publicada; compasso e divisão em compassos propostos pela app.", s:"[Quadra]\n| A | E7 | A | A7 |\n| D | Bm | E7 | A |"},
+    {g:'pt', t:"Maria Faia", a:"Tradicional (Beira Baixa)", k:"Am", bpm:96, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes de uma cifra publicada; compasso e divisão em compassos propostos pela app.", s:"[Quadra]\n| Am | E | Am | Am |\n| G | C | E | Am |"},
+    {g:'pt', t:"O fado dos passarinhos", a:"Tradicional (Açores)", k:"C", bpm:96, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes de uma cifra publicada; compasso e divisão em compassos propostos pela app.", s:"[Quadra]\n| C G | C | G | C |\n| F | F | G | C |"},
+    {g:'pt', t:"O sol perguntou à lua", a:"Tradicional (Açores)", k:"Gm", bpm:84, m:"4/4", p:"D.DU.UDU", n:1, f:"Melodia tradicional. Acordes de uma cifra publicada; compasso e divisão em compassos propostos pela app.", s:"[Quadra]\n| Gm | Gm7 | D#dim | D7 | x2\n[Final]\n| D7 | D7 | Gm | Gm |"},
+    {g:'pt', t:"Os bravos", a:"Tradicional (Açores)", k:"Am", bpm:96, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes de uma cifra publicada; compasso e divisão em compassos propostos pela app.", s:"[Quadra]\n| Am | E | Am | E | x2"},
+    {g:'pt', t:"Ribeira vai cheia", a:"Tradicional", k:"A", bpm:100, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes de uma cifra publicada; compasso e divisão em compassos propostos pela app.", s:"[Quadra]\n| A | A | E | E |\n| E | E | A | A |"},
+    {g:'pt', t:"Sapateia", a:"Tradicional (Açores)", k:"A", bpm:104, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes de uma cifra publicada; compasso e divisão em compassos propostos pela app.", s:"[Quadra]\n| E7 | A | x4\n[Refrão]\n| A | D | Bm | E | x2"},
+    {g:'pt', t:"Resineiro engraçado", a:"Tradicional (Beira Alta)", k:"A", bpm:100, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes de uma cifra publicada; compasso e divisão em compassos propostos pela app.", s:"[Quadra]\n| A D | A | D | A |\n| D | E7 | A | A |"},
+    {g:'pt', t:"Manuel Cuco", a:"Tradicional", k:"Am", bpm:120, m:"3/4", p:"D.DUDU", n:1, f:"Melodia tradicional. Acordes de uma cifra publicada; compasso e divisão em compassos propostos pela app.", s:"[Quadra]\n| Am | Dm | Am | Am |\n| E7 | E7 | Am | Am |\n| E7 | Am |"},
+    {g:'pt', t:"A plaina", a:"Tradicional (Alentejo)", k:"C", bpm:100, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes de uma cifra publicada; compasso e divisão em compassos propostos pela app.", s:"[Quadra]\n| C | C | F G | C | x2\n[Refrão]\n| F C | G C | F G | C |"},
+    {g:'pt', t:"Laurinda", a:"Tradicional", k:"Am", bpm:84, m:"4/4", p:"D.DU.UDU", n:1, f:"Melodia tradicional. Acordes de uma cifra publicada; compasso e divisão em compassos propostos pela app.", s:"[Quadra]\n| Am | Dm | Am | E |\n| Am | Dm | E | Am |"},
+    {g:'pt', t:"A saia da Carolina", a:"Tradicional", k:"C", bpm:120, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. Acordes de uma cifra publicada; compasso e divisão em compassos propostos pela app.", s:"[Quadra]\n| C | C | G | C |\n| G | G | C | C |\n[Refrão]\n| G | C | G | C | x4"},
+    {g:'pt', t:"Senhor da Pedra", a:"Tradicional", k:"C", bpm:104, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. A fonte dá os acordes, mas não a ordem certa: a sequência é proposta pela app. Confirma a cantar.", s:"[Quadra]\n| C | G | G | C | x2"},
+    {g:'pt', t:"Papagaio loiro", a:"Tradicional", k:"A", bpm:96, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. A fonte dá os acordes, mas não a ordem certa: a sequência é proposta pela app. Confirma a cantar.", s:"[Quadra]\n| A | E | E | A | x2"},
+    {g:'pt', t:"Ó Rosinha do meio", a:"Tradicional", k:"A", bpm:110, m:"3/4", p:"D.DUDU", n:1, f:"Melodia tradicional. A fonte dá os acordes, mas não a ordem certa: a sequência é proposta pela app. Confirma a cantar.", s:"[Quadra]\n| A | A | E | E |\n| E | E | A | A |"},
+    {g:'pt', t:"Marião", a:"Tradicional (Trás-os-Montes)", k:"C", bpm:88, m:"2/4", p:"D.DU", n:1, f:"Melodia tradicional. A fonte dá os acordes, mas não a ordem certa: a sequência é proposta pela app. Confirma a cantar.", s:"[Quadra]\n| C | F | G | C |\n[Refrão]\n| Am | G | C | C |"},
     {t:'Cadência andaluza (exercício)', a:'Flamenco', k:'Am', bpm:100, m:'4/4', p:'D.DU.UDU', s:'[Vamp]\n| Am | G | F | E | x4'},
     {t:'Blues de 12 compassos em A (exercício)', a:'Blues', k:'A', bpm:90, m:'4/4', p:'D.DUD.DU', s:'[Blues]\n| A7 | A7 | A7 | A7 |\n| D7 | D7 | A7 | A7 |\n| E7 | D7 | A7 | E7 |'},
     {t:'House of the Rising Sun', a:'Tradicional (versão The Animals)', k:'Am', bpm:75, m:'6/8', p:'DUUDUU', s:'[Verso]\n| Am | C | D | F |\n| Am | C | E | E |\n| Am | C | D | F |\n| Am | E | Am | E |'},
@@ -3929,6 +3983,78 @@ Regras:
     ['pt', 'Tradicionais portuguesas', 'Melodias tradicionais, de domínio público. O acompanhamento (tónica, quarta e quinta) é uma proposta simples para cantar e tocar; confirma-o a cantar e muda o que não soar bem.'],
     ['', 'Outras', '']
   ];
+  // Cancioneiro tradicional por completar: [título, região, acordes conhecidos]. Gerado a partir de data/cancioneiro.json.
+  const CATPT = [
+    ["A senhora Chamarrita", "Açores", ""],
+    ["Agora que eu vou cantar", "", ""],
+    ["Alta vai a lua", "Trás-os-Montes", ""],
+    ["Amores do Douro", "", ""],
+    ["Ao romper da bela aurora", "", ""],
+    ["As armas do meu adufe", "Beira Baixa", ""],
+    ["Barqueiro", "", ""],
+    ["Cantiga da roda", "Beira Baixa", ""],
+    ["Casei-me cun pastori", "Trás-os-Montes", ""],
+    ["Cerigoça", "Trás-os-Montes", ""],
+    ["Chamarrita", "Madeira", ""],
+    ["Chapéu novo", "", ""],
+    ["Chin-glin-din", "Trás-os-Montes", ""],
+    ["Da serra veio um pastor", "", ""],
+    ["Delicada da cintura", "Alentejo", ""],
+    ["Diz a laranja ao limão", "Alentejo", ""],
+    ["Doidas andam as galinhas", "", ""],
+    ["Dom solidom", "", ""],
+    ["Em 25 de Março", "", ""],
+    ["Entrai, pastores", "", ""],
+    ["Era uma vez um cavalo", "", ""],
+    ["Eu fui à terra do bravo", "Açores", ""],
+    ["Eu hei-de amar uma pedra", "Alentejo", ""],
+    ["Eu sou um coelhinho", "", ""],
+    ["Foi na noite de Natal", "", ""],
+    ["Fui-te ver, estavas lavando", "Alentejo", ""],
+    ["Jardim da Celeste", "", ""],
+    ["Josezito", "", ""],
+    ["Larau-larito", "", ""],
+    ["Marinheiro", "", ""],
+    ["Meu lírio roxo", "", ""],
+    ["Nana, nana, meu menino", "", ""],
+    ["No alto daquela serra", "", ""],
+    ["Não olhes p'ra mim, não olhes", "Alentejo", ""],
+    ["Não se me dá que vindimem", "", ""],
+    ["O Menino", "", ""],
+    ["O balão do João", "", ""],
+    ["O ladrão do negro melro", "", ""],
+    ["O milho da nossa terra", "", ""],
+    ["O que manto de tristeza", "Alentejo", ""],
+    ["O senhor do meio", "", ""],
+    ["Oh oh meu menino", "Trás-os-Montes", ""],
+    ["Oh, que janela tão alta", "", ""],
+    ["Olha as ceifeiras", "", ""],
+    ["Olhei para o céu", "", ""],
+    ["Oliveira pequenina", "", ""],
+    ["Os olhos da Marianita", "", ""],
+    ["Por riba se ceifa o pão", "Trás-os-Montes", ""],
+    ["Porque não me vês, Joana", "Alentejo", ""],
+    ["Pur beilar el pingacho", "Trás-os-Montes", ""],
+    ["Regadinho", "", ""],
+    ["Romance da Lhoba", "Trás-os-Montes", ""],
+    ["Rouxinol repica o cante", "Alentejo", ""],
+    ["S. Simão", "", ""],
+    ["Senhor Galandum", "Trás-os-Montes", ""],
+    ["Senhor da Serra", "Beira", ""],
+    ["Senhora Dona Anica", "", ""],
+    ["Senhora do Almurtão", "Beira Baixa", ""],
+    ["Tintim", "", ""],
+    ["Trigueirinha", "", ""],
+    ["Truz truz truz", "", ""],
+    ["Trângulo-mângulo", "", ""],
+    ["Vai colher a rosa", "", ""],
+    ["Vem cantar à roda", "", ""],
+    ["Zabelinha", "", ""],
+    ["Ó ladrão que te vais embora", "", ""],
+    ["Ó menino ó", "Trás-os-Montes", ""],
+    ["Ó minha amora madura", "", ""],
+    ["Ó patrão dê-me um cigarro", "Alentejo", ""],
+  ];
   function renderLib(){
     const f = ($('#fd-filter').value || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
     let o = libMineHtml(f);
@@ -3937,6 +4063,9 @@ Regras:
       if (!items.length) return;
       o += `<li class="libh">${name}${how ? `<i>${how}</i>` : ''}</li>` + items.map(({x, i}) => `<li><button type="button" data-i="${i}"><b>${esc(x.t)}</b><small>${esc(x.a)} · ${esc(x.k)} · ${x.m} · ${x.bpm} BPM${x.c ? ' · cejilla ' + x.c : ''}</small></button></li>`).join('');
     });
+    const nf = x => x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    const cat = CATPT.filter(c => !f || nf(c[0] + ' ' + c[1] + ' tradicional').includes(f));
+    if (cat.length) o += `<li class="libh">Tradicionais portuguesas por completar<i>${CATPT.length} títulos encontrados em cancioneiros portugueses, ainda sem folha de acordes. Toca num título para o pôr na procura.</i></li>` + cat.map(c => `<li><button type="button" data-cat="${esc(c[0])}"><b>${esc(c[0])}</b><small>${esc([c[1] || 'Região por confirmar', c[2] ? 'acordes: ' + c[2] : ''].filter(Boolean).join(' · '))}</small></button></li>`).join('');
     $('#fd-lib').innerHTML = o || '<li class="status">Nada com esse nome na biblioteca.</li>';
   }
   function renderFind(){
@@ -3956,8 +4085,10 @@ Regras:
     $('#fd-stop').addEventListener('click', () => { if (fdCtl) fdCtl.abort(); });
     $('#fd-result').addEventListener('click', e => { if (e.target.closest('#fd-open') && fdLast) loadSongData(fdLast); });
     $('#fd-filter').addEventListener('input', renderLib);
-    $('#fd-lib').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.mine || b.dataset.del){ libMine(b); return; } const x = LIB[+b.dataset.i];
-      loadSongData({name:x.t + ' — ' + x.a, text:x.s, key:x.k, tempo:x.bpm, meter:x.m, pat:x.p, capo:x.c || 0, feel:x.n ? 'Melodia tradicional. Acompanhamento simples proposto pela app (tónica, quarta e quinta): confirma-o a cantar.' : 'Versão simplificada da biblioteca: confirma de ouvido.'}); });
+    $('#fd-lib').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.mine || b.dataset.del){ libMine(b); return; }
+      if (b.dataset.cat){ $('#fd-q').value = b.dataset.cat + ', tradicional portuguesa'; renderFind(); $('#h-fd-ask').scrollIntoView({block:'start', behavior:'smooth'}); return; }
+      const x = LIB[+b.dataset.i];
+      loadSongData({name:x.t + ' — ' + x.a, text:x.s, key:x.k, tempo:x.bpm, meter:x.m, pat:x.p, capo:x.c || 0, feel:x.f ? x.f : x.n ? 'Melodia tradicional. Acompanhamento simples proposto pela app (tónica, quarta e quinta): confirma-o a cantar.' : 'Versão simplificada da biblioteca: confirma de ouvido.'}); });
     $('#fd-add').addEventListener('click', addCifra);
     $('#fd-conv').addEventListener('click', () => {
       const r = convertSheet($('#fd-paste').value);
