@@ -28,6 +28,18 @@
   "CC": {
    "nome": "Cifras.com.br e Cifra Club",
    "url": "https://www.cifras.com.br/cifra/zeca-afonso/milho-verde"
+  },
+  "PA": {
+   "nome": "Paulo Antunes, Músicas infantis para ukulele (2020)",
+   "url": "https://fliphtml5.com/hlrqd/gkjg/basic"
+  },
+  "VC": {
+   "nome": "Vitamina C (vitaminac.pt)",
+   "url": ""
+  },
+  "TM": {
+   "nome": "Pedro Fernandes Tomás, Cantares do povo (1919)",
+   "url": "https://archive.org/details/cantaresdopovopo00fernuoft"
   }
  },
  "cancoes": [
@@ -307,6 +319,24 @@
    "notas": ""
   },
   {
+   "titulo": "Senhor da Serra",
+   "regiao": "Beira",
+   "acordes": [
+    "Am",
+    "E7"
+   ],
+   "estado": "Tirados da melodia",
+   "livro": false,
+   "app": true,
+   "fontes": [
+    "PP",
+    "TM"
+   ],
+   "tom": "Am",
+   "compasso": "3/4",
+   "notas": "Lida na pauta de 1919, em Sol menor; na app está em Lá menor"
+  },
+  {
    "titulo": "A moda da Rita",
    "regiao": "",
    "acordes": [
@@ -490,6 +520,45 @@
    "notas": ""
   },
   {
+   "titulo": "Papagaio loiro",
+   "regiao": "",
+   "acordes": [
+    "A",
+    "E"
+   ],
+   "estado": "Uma só fonte",
+   "livro": false,
+   "app": true,
+   "fontes": [
+    "CM",
+    "RB",
+    "SM",
+    "PA"
+   ],
+   "tom": "A",
+   "compasso": "2/4",
+   "notas": ""
+  },
+  {
+   "titulo": "As armas do meu adufe",
+   "regiao": "Beira Baixa",
+   "acordes": [
+    "D",
+    "A"
+   ],
+   "estado": "Uma só fonte",
+   "livro": false,
+   "app": true,
+   "fontes": [
+    "CM",
+    "PP",
+    "VC"
+   ],
+   "tom": "D",
+   "compasso": "6/8",
+   "notas": "6/8 segundo a cifra"
+  },
+  {
    "titulo": "Bailinho da Madeira",
    "regiao": "Madeira",
    "acordes": [
@@ -509,6 +578,26 @@
    "notas": "Autoria a confirmar antes de imprimir"
   },
   {
+   "titulo": "Ao romper da bela aurora",
+   "regiao": "",
+   "acordes": [
+    "F",
+    "G",
+    "C",
+    "C7"
+   ],
+   "estado": "Uma só fonte",
+   "livro": false,
+   "app": true,
+   "fontes": [
+    "PP",
+    "CC"
+   ],
+   "tom": "C",
+   "compasso": "2/4",
+   "notas": ""
+  },
+  {
    "titulo": "Eu ouvi um passarinho",
    "regiao": "",
    "acordes": [
@@ -521,6 +610,24 @@
    "fontes": [
     "DC",
     "SM"
+   ],
+   "tom": "C",
+   "compasso": "2/4",
+   "notas": ""
+  },
+  {
+   "titulo": "Jardim da Celeste",
+   "regiao": "",
+   "acordes": [
+    "C",
+    "G7"
+   ],
+   "estado": "Uma só fonte",
+   "livro": false,
+   "app": true,
+   "fontes": [
+    "RS",
+    "PA"
    ],
    "tom": "C",
    "compasso": "2/4",
@@ -546,6 +653,44 @@
    "notas": ""
   },
   {
+   "titulo": "O balão do João",
+   "regiao": "",
+   "acordes": [
+    "C",
+    "G7"
+   ],
+   "estado": "Uma só fonte",
+   "livro": false,
+   "app": true,
+   "fontes": [
+    "RS",
+    "PA"
+   ],
+   "tom": "C",
+   "compasso": "2/4",
+   "notas": "A melodia parece ser a alemã de Hänschen klein; a confirmar"
+  },
+  {
+   "titulo": "Os olhos da Marianita",
+   "regiao": "",
+   "acordes": [
+    "C",
+    "G7",
+    "F",
+    "G"
+   ],
+   "estado": "Uma só fonte",
+   "livro": false,
+   "app": true,
+   "fontes": [
+    "CM",
+    "CC"
+   ],
+   "tom": "C",
+   "compasso": "2/4",
+   "notas": ""
+  },
+  {
    "titulo": "Pezinho da vila",
    "regiao": "Açores",
    "acordes": [
@@ -561,6 +706,62 @@
    ],
    "tom": "C",
    "compasso": "2/4",
+   "notas": ""
+  },
+  {
+   "titulo": "Regadinho",
+   "regiao": "",
+   "acordes": [
+    "C",
+    "G"
+   ],
+   "estado": "Uma só fonte",
+   "livro": false,
+   "app": true,
+   "fontes": [
+    "CM",
+    "CC"
+   ],
+   "tom": "C",
+   "compasso": "2/4",
+   "notas": "A cifra só traz a primeira quadra"
+  },
+  {
+   "titulo": "Senhora do Almurtão",
+   "regiao": "Beira Baixa",
+   "acordes": [
+    "Dm",
+    "Bb",
+    "C",
+    "A7"
+   ],
+   "estado": "Uma só fonte",
+   "livro": false,
+   "app": true,
+   "fontes": [
+    "CM",
+    "CC"
+   ],
+   "tom": "Dm",
+   "compasso": "3/4",
+   "notas": "A moda alterna 2/4 e 3/4; a app só tem um compasso por canção e usa 3/4"
+  },
+  {
+   "titulo": "Ó Rosinha do meio",
+   "regiao": "",
+   "acordes": [
+    "A",
+    "E"
+   ],
+   "estado": "Uma só fonte",
+   "livro": false,
+   "app": true,
+   "fontes": [
+    "CM",
+    "RB"
+   ],
+   "tom": "A",
+   "compasso": "3/4",
    "notas": ""
   },
   {
@@ -978,25 +1179,6 @@
    "notas": ""
   },
   {
-   "titulo": "Papagaio loiro",
-   "regiao": "",
-   "acordes": [
-    "A",
-    "E"
-   ],
-   "estado": "Ordem proposta",
-   "livro": false,
-   "app": true,
-   "fontes": [
-    "CM",
-    "RB",
-    "SM"
-   ],
-   "tom": "A",
-   "compasso": "2/4",
-   "notas": ""
-  },
-  {
    "titulo": "Marião",
    "regiao": "Trás-os-Montes",
    "acordes": [
@@ -1014,24 +1196,6 @@
    ],
    "tom": "C",
    "compasso": "2/4",
-   "notas": ""
-  },
-  {
-   "titulo": "Ó Rosinha do meio",
-   "regiao": "",
-   "acordes": [
-    "A",
-    "E"
-   ],
-   "estado": "Ordem proposta",
-   "livro": false,
-   "app": true,
-   "fontes": [
-    "CM",
-    "RB"
-   ],
-   "tom": "A",
-   "compasso": "3/4",
    "notas": ""
   },
   {
@@ -1107,6 +1271,24 @@
    "notas": "Acordes propostos por mim"
   },
   {
+   "titulo": "Josezito",
+   "regiao": "",
+   "acordes": [
+    "Am",
+    "E7"
+   ],
+   "estado": "Acordes propostos",
+   "livro": false,
+   "app": true,
+   "fontes": [
+    "CM",
+    "RB"
+   ],
+   "tom": "Am",
+   "compasso": "3/4",
+   "notas": "Autoria a confirmar antes de imprimir"
+  },
+  {
    "titulo": "Atirei o pau ao gato",
    "regiao": "",
    "acordes": [
@@ -1125,6 +1307,40 @@
    "notas": "Acordes propostos por mim"
   },
   {
+   "titulo": "Doidas andam as galinhas",
+   "regiao": "",
+   "acordes": [
+    "C",
+    "G7"
+   ],
+   "estado": "Acordes propostos",
+   "livro": false,
+   "app": true,
+   "fontes": [
+    "RS"
+   ],
+   "tom": "C",
+   "compasso": "2/4",
+   "notas": ""
+  },
+  {
+   "titulo": "Era uma vez um cavalo",
+   "regiao": "",
+   "acordes": [
+    "C",
+    "G7"
+   ],
+   "estado": "Acordes propostos",
+   "livro": false,
+   "app": true,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "C",
+   "compasso": "2/4",
+   "notas": ""
+  },
+  {
    "titulo": "Vira do Minho",
    "regiao": "Minho",
    "acordes": [
@@ -1140,36 +1356,6 @@
    "tom": "G",
    "compasso": "3/4",
    "notas": ""
-  },
-  {
-   "titulo": "As armas do meu adufe",
-   "regiao": "Beira Baixa",
-   "acordes": [],
-   "estado": "Sem acordes",
-   "livro": false,
-   "app": false,
-   "fontes": [
-    "CM",
-    "PP"
-   ],
-   "tom": "",
-   "compasso": "",
-   "notas": ""
-  },
-  {
-   "titulo": "Josezito",
-   "regiao": "",
-   "acordes": [],
-   "estado": "Sem acordes",
-   "livro": false,
-   "app": false,
-   "fontes": [
-    "CM",
-    "RB"
-   ],
-   "tom": "",
-   "compasso": "",
-   "notas": "Autoria a confirmar antes de imprimir"
   },
   {
    "titulo": "No alto daquela serra",
@@ -1196,21 +1382,6 @@
    "fontes": [
     "CM",
     "PP"
-   ],
-   "tom": "",
-   "compasso": "",
-   "notas": ""
-  },
-  {
-   "titulo": "Regadinho",
-   "regiao": "",
-   "acordes": [],
-   "estado": "Sem acordes",
-   "livro": false,
-   "app": false,
-   "fontes": [
-    "CM",
-    "CC"
    ],
    "tom": "",
    "compasso": "",
@@ -1260,20 +1431,6 @@
   },
   {
    "titulo": "Amores do Douro",
-   "regiao": "",
-   "acordes": [],
-   "estado": "Sem acordes",
-   "livro": false,
-   "app": false,
-   "fontes": [
-    "PP"
-   ],
-   "tom": "",
-   "compasso": "",
-   "notas": ""
-  },
-  {
-   "titulo": "Ao romper da bela aurora",
    "regiao": "",
    "acordes": [],
    "estado": "Sem acordes",
@@ -1427,20 +1584,6 @@
    "notas": ""
   },
   {
-   "titulo": "Doidas andam as galinhas",
-   "regiao": "",
-   "acordes": [],
-   "estado": "Sem acordes",
-   "livro": false,
-   "app": false,
-   "fontes": [
-    "RS"
-   ],
-   "tom": "",
-   "compasso": "",
-   "notas": ""
-  },
-  {
    "titulo": "Dom solidom",
    "regiao": "",
    "acordes": [],
@@ -1477,20 +1620,6 @@
    "app": false,
    "fontes": [
     "PP"
-   ],
-   "tom": "",
-   "compasso": "",
-   "notas": ""
-  },
-  {
-   "titulo": "Era uma vez um cavalo",
-   "regiao": "",
-   "acordes": [],
-   "estado": "Sem acordes",
-   "livro": false,
-   "app": false,
-   "fontes": [
-    "CM"
    ],
    "tom": "",
    "compasso": "",
@@ -1561,20 +1690,6 @@
    "app": false,
    "fontes": [
     "PP"
-   ],
-   "tom": "",
-   "compasso": "",
-   "notas": ""
-  },
-  {
-   "titulo": "Jardim da Celeste",
-   "regiao": "",
-   "acordes": [],
-   "estado": "Sem acordes",
-   "livro": false,
-   "app": false,
-   "fontes": [
-    "RS"
    ],
    "tom": "",
    "compasso": "",
@@ -1673,20 +1788,6 @@
    "app": false,
    "fontes": [
     "PP"
-   ],
-   "tom": "",
-   "compasso": "",
-   "notas": ""
-  },
-  {
-   "titulo": "O balão do João",
-   "regiao": "",
-   "acordes": [],
-   "estado": "Sem acordes",
-   "livro": false,
-   "app": false,
-   "fontes": [
-    "RS"
    ],
    "tom": "",
    "compasso": "",
@@ -1805,20 +1906,6 @@
    "notas": ""
   },
   {
-   "titulo": "Os olhos da Marianita",
-   "regiao": "",
-   "acordes": [],
-   "estado": "Sem acordes",
-   "livro": false,
-   "app": false,
-   "fontes": [
-    "CM"
-   ],
-   "tom": "",
-   "compasso": "",
-   "notas": ""
-  },
-  {
    "titulo": "Por riba se ceifa o pão",
    "regiao": "Trás-os-Montes",
    "acordes": [],
@@ -1917,20 +2004,6 @@
    "notas": "Repertório mirandês"
   },
   {
-   "titulo": "Senhor da Serra",
-   "regiao": "Beira",
-   "acordes": [],
-   "estado": "Sem acordes",
-   "livro": false,
-   "app": false,
-   "fontes": [
-    "PP"
-   ],
-   "tom": "",
-   "compasso": "",
-   "notas": ""
-  },
-  {
    "titulo": "Senhora Dona Anica",
    "regiao": "",
    "acordes": [],
@@ -1943,20 +2016,6 @@
    "tom": "",
    "compasso": "",
    "notas": ""
-  },
-  {
-   "titulo": "Senhora do Almurtão",
-   "regiao": "Beira Baixa",
-   "acordes": [],
-   "estado": "Sem acordes",
-   "livro": false,
-   "app": false,
-   "fontes": [
-    "CM"
-   ],
-   "tom": "",
-   "compasso": "",
-   "notas": "Ré menor, alterna 2/4 e 3/4 segundo Cantar Mais"
   },
   {
    "titulo": "Tintim",
