@@ -1,0 +1,2069 @@
+{
+ "atualizado": "2027-01-01",
+ "fontes": {
+  "CM": {
+   "nome": "Cantar Mais, canções tradicionais (APEM)",
+   "url": "https://www.cantarmais.pt/pt/cancoes/tradicionais"
+  },
+  "PP": {
+   "nome": "Popular portuguesa (coletânea de cifras)",
+   "url": "https://pt.slideshare.net/cifrasetabs/popular-portuguesa-7493049"
+  },
+  "DC": {
+   "nome": "Dar corda à casa, A Oficina (Guimarães)",
+   "url": "https://veduta.aoficina.pt/sons/dar_corda_a_casa.pdf"
+  },
+  "RS": {
+   "nome": "Rui Santos, Tablaturas para cavaquinho",
+   "url": "https://www.amazon.com.br/Tablaturas-para-Cavaquinho-Tradicionais-Portuguesas-ebook/dp/B0DWKXMWJV"
+  },
+  "RB": {
+   "nome": "João Reboredo, Da música à canção (2017)",
+   "url": "https://www.cm-alfandegadafe.pt/cmalfandegadafe/uploads/writer_file/document/2399/da_musica_a_cancao.pdf"
+  },
+  "SM": {
+   "nome": "Salão Musical, 10 músicas fáceis para cavaquinho",
+   "url": "https://www.salaomusical.com/pt/blog-instrumentos-musicais/433_10-musicas-faceis-para-tocar-no-cavaquinho.html"
+  },
+  "CC": {
+   "nome": "Cifras.com.br e Cifra Club",
+   "url": "https://www.cifras.com.br/cifra/zeca-afonso/milho-verde"
+  }
+ },
+ "cancoes": [
+  {
+   "titulo": "Ao passar a ribeirinha",
+   "regiao": "Açores",
+   "acordes": [
+    "A",
+    "E7"
+   ],
+   "estado": "Acordes conferidos",
+   "livro": true,
+   "app": true,
+   "fontes": [
+    "CM",
+    "PP",
+    "DC",
+    "RS",
+    "RB"
+   ],
+   "tom": "A",
+   "compasso": "2/4",
+   "notas": ""
+  },
+  {
+   "titulo": "Malhão",
+   "regiao": "Minho",
+   "acordes": [
+    "G",
+    "D7"
+   ],
+   "estado": "Acordes conferidos",
+   "livro": true,
+   "app": true,
+   "fontes": [
+    "PP",
+    "DC",
+    "RS",
+    "SM",
+    "CC"
+   ],
+   "tom": "G",
+   "compasso": "2/4",
+   "notas": ""
+  },
+  {
+   "titulo": "Ó rama, ó que linda rama",
+   "regiao": "Alentejo",
+   "acordes": [
+    "C",
+    "F",
+    "G7"
+   ],
+   "estado": "Acordes conferidos",
+   "livro": true,
+   "app": true,
+   "fontes": [
+    "CM",
+    "PP",
+    "DC",
+    "RS",
+    "RB"
+   ],
+   "tom": "C",
+   "compasso": "3/4",
+   "notas": "Compasso a confirmar: 2/4 no livro, 3/4 na app"
+  },
+  {
+   "titulo": "Laurindinha",
+   "regiao": "",
+   "acordes": [
+    "G",
+    "C",
+    "D7"
+   ],
+   "estado": "Acordes conferidos",
+   "livro": true,
+   "app": true,
+   "fontes": [
+    "DC",
+    "RS",
+    "RB",
+    "SM"
+   ],
+   "tom": "G",
+   "compasso": "3/4",
+   "notas": ""
+  },
+  {
+   "titulo": "Indo eu, a caminho de Viseu",
+   "regiao": "Beira Alta",
+   "acordes": [
+    "A",
+    "E7"
+   ],
+   "estado": "Acordes conferidos",
+   "livro": true,
+   "app": true,
+   "fontes": [
+    "CM",
+    "PP",
+    "SM"
+   ],
+   "tom": "G",
+   "compasso": "2/4",
+   "notas": "Também aparece como \"A caminho de Viseu\""
+  },
+  {
+   "titulo": "Milho verde",
+   "regiao": "Beira Baixa",
+   "acordes": [
+    "G",
+    "Am",
+    "C"
+   ],
+   "estado": "Acordes conferidos",
+   "livro": true,
+   "app": true,
+   "fontes": [
+    "PP",
+    "RB",
+    "CC"
+   ],
+   "tom": "G",
+   "compasso": "2/4",
+   "notas": "A app já tinha uma versão só com G e D7"
+  },
+  {
+   "titulo": "Oliveira da serra",
+   "regiao": "Alentejo",
+   "acordes": [
+    "C",
+    "G7"
+   ],
+   "estado": "Acordes conferidos",
+   "livro": true,
+   "app": true,
+   "fontes": [
+    "CM",
+    "PP",
+    "DC"
+   ],
+   "tom": "C",
+   "compasso": "2/4",
+   "notas": ""
+  },
+  {
+   "titulo": "Tia Anica de Loulé",
+   "regiao": "Algarve",
+   "acordes": [
+    "A",
+    "E7"
+   ],
+   "estado": "Acordes conferidos",
+   "livro": true,
+   "app": true,
+   "fontes": [
+    "PP",
+    "DC"
+   ],
+   "tom": "A",
+   "compasso": "2/4",
+   "notas": ""
+  },
+  {
+   "titulo": "Ó Rosa, arredonda a saia",
+   "regiao": "",
+   "acordes": [
+    "D",
+    "A7"
+   ],
+   "estado": "Acordes conferidos",
+   "livro": true,
+   "app": true,
+   "fontes": [
+    "PP",
+    "SM"
+   ],
+   "tom": "D",
+   "compasso": "2/4",
+   "notas": ""
+  },
+  {
+   "titulo": "Bailinho da Madeira",
+   "regiao": "Madeira",
+   "acordes": [
+    "A",
+    "E7"
+   ],
+   "estado": "Uma só fonte",
+   "livro": false,
+   "app": true,
+   "fontes": [
+    "PP",
+    "RS",
+    "SM"
+   ],
+   "tom": "A",
+   "compasso": "2/4",
+   "notas": "Autoria a confirmar antes de imprimir"
+  },
+  {
+   "titulo": "Charamba",
+   "regiao": "Açores",
+   "acordes": [
+    "Am",
+    "G7",
+    "C",
+    "F",
+    "E"
+   ],
+   "estado": "Uma só fonte",
+   "livro": false,
+   "app": true,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "Am",
+   "compasso": "2/4",
+   "notas": ""
+  },
+  {
+   "titulo": "Menina estás à janela",
+   "regiao": "Alentejo",
+   "acordes": [
+    "C",
+    "F",
+    "G",
+    "Am"
+   ],
+   "estado": "Uma só fonte",
+   "livro": false,
+   "app": true,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "C",
+   "compasso": "2/4",
+   "notas": "No índice da fonte: \"Vou-me embora vou partir\""
+  },
+  {
+   "titulo": "O ladrão",
+   "regiao": "Açores",
+   "acordes": [
+    "Bm",
+    "F#7"
+   ],
+   "estado": "Uma só fonte",
+   "livro": false,
+   "app": true,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "Bm",
+   "compasso": "2/4",
+   "notas": ""
+  },
+  {
+   "titulo": "Olhos pretos",
+   "regiao": "Açores",
+   "acordes": [
+    "C",
+    "F",
+    "G7"
+   ],
+   "estado": "Uma só fonte",
+   "livro": false,
+   "app": true,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "C",
+   "compasso": "2/4",
+   "notas": ""
+  },
+  {
+   "titulo": "Pézinho do Pico",
+   "regiao": "Açores",
+   "acordes": [
+    "A",
+    "E"
+   ],
+   "estado": "Uma só fonte",
+   "livro": false,
+   "app": true,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "A",
+   "compasso": "2/4",
+   "notas": ""
+  },
+  {
+   "titulo": "San Macaio",
+   "regiao": "Açores",
+   "acordes": [
+    "G",
+    "D7"
+   ],
+   "estado": "Uma só fonte",
+   "livro": false,
+   "app": true,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "G",
+   "compasso": "2/4",
+   "notas": ""
+  },
+  {
+   "titulo": "Alecrim",
+   "regiao": "",
+   "acordes": [
+    "C",
+    "G7"
+   ],
+   "estado": "Acordes propostos",
+   "livro": true,
+   "app": true,
+   "fontes": [
+    "CM",
+    "PP",
+    "RS"
+   ],
+   "tom": "C",
+   "compasso": "3/4",
+   "notas": "Acordes propostos por mim"
+  },
+  {
+   "titulo": "A machadinha",
+   "regiao": "",
+   "acordes": [
+    "C",
+    "G7"
+   ],
+   "estado": "Acordes propostos",
+   "livro": false,
+   "app": true,
+   "fontes": [
+    "CM",
+    "PP"
+   ],
+   "tom": "C",
+   "compasso": "2/4",
+   "notas": "A coletânea Popular portuguesa traz Dm e A7"
+  },
+  {
+   "titulo": "As pombinhas da Catrina",
+   "regiao": "",
+   "acordes": [
+    "D",
+    "A7"
+   ],
+   "estado": "Acordes propostos",
+   "livro": true,
+   "app": true,
+   "fontes": [
+    "RS",
+    "SM"
+   ],
+   "tom": "D",
+   "compasso": "2/4",
+   "notas": "Acordes propostos por mim"
+  },
+  {
+   "titulo": "Atirei o pau ao gato",
+   "regiao": "",
+   "acordes": [
+    "C",
+    "F",
+    "G7"
+   ],
+   "estado": "Acordes propostos",
+   "livro": true,
+   "app": true,
+   "fontes": [
+    "RS"
+   ],
+   "tom": "C",
+   "compasso": "2/4",
+   "notas": "Acordes propostos por mim"
+  },
+  {
+   "titulo": "Vira do Minho",
+   "regiao": "Minho",
+   "acordes": [
+    "G",
+    "D7"
+   ],
+   "estado": "Acordes propostos",
+   "livro": false,
+   "app": true,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "G",
+   "compasso": "3/4",
+   "notas": ""
+  },
+  {
+   "titulo": "O mar enrola na areia",
+   "regiao": "",
+   "acordes": [
+    "A",
+    "E"
+   ],
+   "estado": "Só acordes soltos",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM",
+    "DC",
+    "RS",
+    "RB"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Papagaio loiro",
+   "regiao": "",
+   "acordes": [
+    "A",
+    "E"
+   ],
+   "estado": "Só acordes soltos",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM",
+    "RB",
+    "SM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "A minha saia velhinha",
+   "regiao": "Minho",
+   "acordes": [
+    "A",
+    "E7"
+   ],
+   "estado": "Só acordes soltos",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP",
+    "RB"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": "Valsa, segundo Reboredo"
+  },
+  {
+   "titulo": "As armas do meu adufe",
+   "regiao": "Beira",
+   "acordes": [
+    "A",
+    "D",
+    "E7"
+   ],
+   "estado": "Só acordes soltos",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM",
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Pezinho da vila",
+   "regiao": "Açores",
+   "acordes": [
+    "C",
+    "G"
+   ],
+   "estado": "Só acordes soltos",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP",
+    "DC"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Ó Rosinha do meio",
+   "regiao": "",
+   "acordes": [
+    "A",
+    "E"
+   ],
+   "estado": "Só acordes soltos",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM",
+    "RB"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "A praia",
+   "regiao": "Açores",
+   "acordes": [
+    "A",
+    "D",
+    "E",
+    "F#m"
+   ],
+   "estado": "Só acordes soltos",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "A senhora Chamarrita",
+   "regiao": "Açores",
+   "acordes": [
+    "C",
+    "F",
+    "G7"
+   ],
+   "estado": "Só acordes soltos",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Bela aurora",
+   "regiao": "Açores",
+   "acordes": [
+    "A",
+    "E",
+    "B7"
+   ],
+   "estado": "Só acordes soltos",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Chamarrita",
+   "regiao": "Madeira",
+   "acordes": [
+    "Am",
+    "E"
+   ],
+   "estado": "Só acordes soltos",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Chula",
+   "regiao": "",
+   "acordes": [
+    "C",
+    "G7"
+   ],
+   "estado": "Só acordes soltos",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Entrudo",
+   "regiao": "Beira Baixa",
+   "acordes": [
+    "F#m",
+    "E"
+   ],
+   "estado": "Só acordes soltos",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": "A fonte traz duas versões"
+  },
+  {
+   "titulo": "Este linho é mourisco",
+   "regiao": "Minho",
+   "acordes": [
+    "Bm",
+    "F#7"
+   ],
+   "estado": "Só acordes soltos",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Lira",
+   "regiao": "Açores",
+   "acordes": [
+    "A",
+    "E7",
+    "A7",
+    "D",
+    "Bm"
+   ],
+   "estado": "Só acordes soltos",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Maria Faia",
+   "regiao": "Beira Baixa",
+   "acordes": [
+    "Am",
+    "E",
+    "G",
+    "C"
+   ],
+   "estado": "Só acordes soltos",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "O fado dos passarinhos",
+   "regiao": "Açores",
+   "acordes": [
+    "C",
+    "G",
+    "F",
+    "D"
+   ],
+   "estado": "Só acordes soltos",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "O sol perguntou à lua",
+   "regiao": "Açores",
+   "acordes": [
+    "Gm",
+    "D7"
+   ],
+   "estado": "Só acordes soltos",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Olhei para o céu",
+   "regiao": "",
+   "acordes": [
+    "F#m",
+    "E"
+   ],
+   "estado": "Só acordes soltos",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": "Ligada a \"Eu hei-de dar ao Menino\" (Natal de Elvas)"
+  },
+  {
+   "titulo": "Os bravos",
+   "regiao": "Açores",
+   "acordes": [
+    "Am",
+    "E"
+   ],
+   "estado": "Só acordes soltos",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Resineiro engraçado",
+   "regiao": "Beira Alta",
+   "acordes": [
+    "A",
+    "D",
+    "E7"
+   ],
+   "estado": "Só acordes soltos",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Ribeira vai cheia",
+   "regiao": "",
+   "acordes": [
+    "A",
+    "D",
+    "E"
+   ],
+   "estado": "Só acordes soltos",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Romance da Lhoba",
+   "regiao": "Trás-os-Montes",
+   "acordes": [
+    "A",
+    "D",
+    "E",
+    "F#m"
+   ],
+   "estado": "Só acordes soltos",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Sapateia",
+   "regiao": "Açores",
+   "acordes": [
+    "A",
+    "D",
+    "E7",
+    "Bm"
+   ],
+   "estado": "Só acordes soltos",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Senhor da Pedra",
+   "regiao": "",
+   "acordes": [
+    "C",
+    "G"
+   ],
+   "estado": "Só acordes soltos",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "DC"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Todos me querem",
+   "regiao": "",
+   "acordes": [
+    "C",
+    "G"
+   ],
+   "estado": "Só acordes soltos",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "DC"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "A barata diz que tem",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM",
+    "RS"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "A moleirinha",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM",
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Eu ouvi um passarinho",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "DC",
+    "SM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Josezito",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM",
+    "RB"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": "Autoria a confirmar antes de imprimir"
+  },
+  {
+   "titulo": "Manuel Cuco",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM",
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Marião",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM",
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "No alto daquela serra",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM",
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "O Menino está dormindo",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM",
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Oh, que janela tão alta",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM",
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Regadinho",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM",
+    "CC"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "A moda da Rita",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "A plaina",
+   "regiao": "Alentejo",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "A pomba",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "A saia da Carolina",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "RS"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Agora que eu vou cantar",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Alta vai a lua",
+   "regiao": "Trás-os-Montes",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Amores do Douro",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Ao romper da bela aurora",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Barqueiro",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Cantar dos Reis (Donões, Montalegre)",
+   "regiao": "Trás-os-Montes",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Cantiga da roda",
+   "regiao": "Beira Baixa",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Canário",
+   "regiao": "Beira Baixa",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": "Região de leitura incerta"
+  },
+  {
+   "titulo": "Casei-me cun pastori",
+   "regiao": "Trás-os-Montes",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": "Em mirandês"
+  },
+  {
+   "titulo": "Cerigoça",
+   "regiao": "Trás-os-Montes",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Chapéu novo",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Chin-glin-din",
+   "regiao": "Trás-os-Montes",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Da serra veio um pastor",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CC"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Delicada da cintura",
+   "regiao": "Alentejo",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Diz a laranja ao limão",
+   "regiao": "Alentejo",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Doidas andam as galinhas",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "RS"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Dom solidom",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Em 25 de Março",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Entrai, pastores",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Era uma vez um cavalo",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Eu fui à terra do bravo",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Eu hei-de amar uma pedra",
+   "regiao": "Alentejo",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Eu sou um coelhinho",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Foi na noite de Natal",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Fui-te ver, estavas lavando",
+   "regiao": "Alentejo",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Jardim da Celeste",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "RS"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Larau-larito",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Laurinda",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Lá vai o comboio",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Marinheiro",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Meu lírio roxo",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Nana, nana, meu menino",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "No alto da montanha",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Não olhes p'ra mim, não olhes",
+   "regiao": "Alentejo",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Não se me dá que vindimem",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "O Menino",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "O balão do João",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "RS"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "O ladrão do negro melro",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "O milho da nossa terra",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "O que manto de tristeza",
+   "regiao": "Alentejo",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": "Título como está na fonte"
+  },
+  {
+   "titulo": "O senhor do meio",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Oh meu S. Bentinho",
+   "regiao": "Minho",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Oh oh meu menino",
+   "regiao": "Trás-os-Montes",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Olha as ceifeiras",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Oliveira pequenina",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Os olhos da Marianita",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Por riba se ceifa o pão",
+   "regiao": "Trás-os-Montes",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": "Região de leitura incerta"
+  },
+  {
+   "titulo": "Porque não me vês, Joana",
+   "regiao": "Alentejo",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Pur beilar el pingacho",
+   "regiao": "Trás-os-Montes",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": "Em mirandês"
+  },
+  {
+   "titulo": "Rouxinol repica o cante",
+   "regiao": "Alentejo",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": "Região de leitura incerta"
+  },
+  {
+   "titulo": "S. Simão",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Senhor Galandum",
+   "regiao": "Trás-os-Montes",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": "Repertório mirandês"
+  },
+  {
+   "titulo": "Senhor da Serra",
+   "regiao": "Beira",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Senhora Dona Anica",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Senhora do Almurtão",
+   "regiao": "Beira Baixa",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": "Ré menor, alterna 2/4 e 3/4 segundo Cantar Mais"
+  },
+  {
+   "titulo": "Tintim",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Trigueirinha",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Truz truz truz",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Trângulo-mângulo",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Três galinhas a cantar",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Uma sardinha",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Vai colher a rosa",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Vem cantar à roda",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Verde-gaio",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Zabelinha",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Ó ladrão que te vais embora",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "CM"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Ó malhão, triste malhão",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "DC"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Ó menino ó",
+   "regiao": "Trás-os-Montes",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Ó minha amora madura",
+   "regiao": "",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  },
+  {
+   "titulo": "Ó patrão dê-me um cigarro",
+   "regiao": "Alentejo",
+   "acordes": [],
+   "estado": "Sem acordes",
+   "livro": false,
+   "app": false,
+   "fontes": [
+    "PP"
+   ],
+   "tom": "",
+   "compasso": "",
+   "notas": ""
+  }
+ ]
+}
