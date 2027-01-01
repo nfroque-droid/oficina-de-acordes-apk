@@ -37,6 +37,14 @@
    "nome": "St Julians Ukulele Club (2014)",
    "url": "http://stjuliansukuleleclub.blogspot.com/2014/10/fui-te-ver-estavas-lavando.html"
   },
+  "CU": {
+   "nome": "ChordU, deteção automática em gravações",
+   "url": "https://chordu.com/chords-tabs-o-quim-barreiros-e-o-can%C3%A1rio-desgarrada-id_034kS9li-Yo"
+  },
+  "CD": {
+   "nome": "Chordify, Cana verde do Ás",
+   "url": "https://chordify.net/chords/as-da-concertina-cana-verde-do-as-video-clip-official-as-da-concertina-ricardo-ferreira"
+  },
   "VC": {
    "nome": "Vitamina C (vitaminac.pt)",
    "url": ""
@@ -1203,6 +1211,42 @@
    "notas": ""
   },
   {
+   "titulo": "Cana verde",
+   "regiao": "Minho",
+   "acordes": [
+    "D",
+    "A7",
+    "G"
+   ],
+   "estado": "Detetados em gravação",
+   "livro": false,
+   "app": true,
+   "fontes": [
+    "CU",
+    "CD"
+   ],
+   "tom": "D",
+   "compasso": "2/4",
+   "notas": "Com a rusga, é a base musical dos cantares ao desafio"
+  },
+  {
+   "titulo": "Desgarrada minhota",
+   "regiao": "Minho",
+   "acordes": [
+    "D",
+    "A7"
+   ],
+   "estado": "Detetados em gravação",
+   "livro": false,
+   "app": true,
+   "fontes": [
+    "CU"
+   ],
+   "tom": "D",
+   "compasso": "2/4",
+   "notas": "Dois acordes em roda, 4 tempos cada; na gravação está em Sol"
+  },
+  {
    "titulo": "Marião",
    "regiao": "Trás-os-Montes",
    "acordes": [
@@ -1221,6 +1265,23 @@
    "tom": "C",
    "compasso": "2/4",
    "notas": ""
+  },
+  {
+   "titulo": "Ramaldeira",
+   "regiao": "Minho e Douro",
+   "acordes": [
+    "G",
+    "D7"
+   ],
+   "estado": "Ordem proposta",
+   "livro": false,
+   "app": true,
+   "fontes": [
+    "CU"
+   ],
+   "tom": "G",
+   "compasso": "2/4",
+   "notas": "Forma de chula"
   },
   {
    "titulo": "Senhor da Pedra",
